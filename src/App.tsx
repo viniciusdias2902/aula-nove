@@ -1,9 +1,13 @@
-import { useState } from "react"
+import { useEffect, useState } from "react"
 import { Display } from "./components/Display"
 
 function App() {
 
   const [count, setCount] = useState(0)
+
+  useEffect(() => {
+    document.title = `${count} curtidas`
+  }, [count])
 
   return (
       <div>
@@ -12,6 +16,7 @@ function App() {
         <button onClick={() => {setCount(count+ 1)}}>Curtir</button>
         <button onClick={() => {setCount(0)}}>Resetar</button>
       </div>
+
   )
 }
 
