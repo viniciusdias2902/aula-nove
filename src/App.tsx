@@ -1,4 +1,5 @@
 import { useState } from "react"
+import { Display } from "./components/Display"
 
 function App() {
 
@@ -7,7 +8,7 @@ function App() {
   return (
       <div>
         <h1>Contador de curtidas</h1>
-        <p>Total: {count}</p>
+        <Display count={count}/>
         <button onClick={() => {setCount(count+ 1)}}>Curtir</button>
       </div>
   )
